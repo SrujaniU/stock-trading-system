@@ -1,4 +1,4 @@
-1,TCS,2000,3
+1,TCS,3000,5
 2,Zerodha,200,3
 3,Vedanta,3000,4
 4,Suzlon,4000,6
