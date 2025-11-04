@@ -1,0 +1,5 @@
+1,TCS,2000,3
+2,Zerodha,200,3
+3,Vedanta,3000,4
+4,Suzlon,4000,6
+5,Infosys,3000,9

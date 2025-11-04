@@ -1,0 +1,10 @@
+1,Srujani,srujani.ukirade24@gmail.com,Srujani@2023,ADMIN,10000
+0,,,,,10000
+2,Srujan,srujan@gmail.com,Srujan@123,USER,10000
+2,cd,"c:\Users\comp\OneDrive\Desktop\NEWCODE\OOPS\stock-management\",;,if,10000
+5,Sunita,sunita@gmail.com,Sunita@123,USER,10000
+1,Srujani,srujani.ukirade20@gmail.com,Sruj20,ADMIN,10000
+1,Samruddhi,samruddhi@gmail.com,sam123,USER,10000
+1,gunjam,gunjan@gmail.com,gunjan20,USER,10000
+7,Radhika,radhika@gmail.com,radha123,USER,10000
+1,Radha,radha@gmail.com,radha@123,USER,10000
